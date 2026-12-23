@@ -1,0 +1,29 @@
+# Relics of Ermor
+
+Resource pack pro Minecraft Java Edition **26.4.1** s vlastními modely zbraní, nástrojů, zbroje, koní a křídel.
+
+1. Stáhni `Relics-of-Ermor-26.4.1.zip` z [Releases](https://github.com/Crashis/relics-of-ermor/releases/latest).
+2. Vlož ZIP do složky `resourcepacks` svého profilu a zapni ho ve hře.
+3. V kovadlině přejmenuj odpovídající předmět přesně podle katalogu. Pro koně použij jmenovku nebo pojmenuj koňské brnění.
+
+Plné efekty na klávese **V** a vlastní modely nošené zbroje, elytry a koní používají klientské mody Relics of Ermor Animations a Better Armor. Mody jsou dostupné majiteli repozitářů a lidem s uděleným přístupem.
+
+## Sety
+
+- [Frost](sets/frost.md)
+- [Ember](sets/ember.md)
+- [Venom](sets/venom.md)
+- [Void](sets/void.md)
+- [Celestial](sets/celestial.md)
+- [Solar](sets/solar.md)
+- [Lunar](sets/lunar.md)
+- [Hell](sets/hell.md)
+- [Dragon](sets/drake.md)
+- [Ocean](sets/ocean.md)
+- [Crypt](sets/crypt.md)
+- [Fallen](sets/fallen.md)
+- [Crimson](sets/crimson.md)
+- [Warlord](sets/warlord.md)
+- [Caliburn a velké luky](sets/special.md)
+
+Náhledy vycházejí z návrhů předmětů. Ve hře se vzhled mění podle animace a pohledu.
