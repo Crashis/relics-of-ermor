@@ -35,4 +35,8 @@ Plné efekty na klávese **V** a vlastní modely nošené zbroje, elytry a koní
 - [Druid](sets/druid.md)
 - [Caliburn a velké luky](sets/special.md)
 
+## Blades of Majestica
+
+Původní balík od **Eftanna** má vlastní přehled: [119 zbraní s názvy a náhledy](sets/blades-of-majestica.md). Zbraně z něj nejsou součástí tohoto ZIPu.
+
 Náhledy vycházejí z návrhů předmětů. Ve hře se vzhled mění podle animace a pohledu.
