@@ -1,6 +1,10 @@
 # Relics of Ermor
 
+<img src="pack.png" alt="Erb Relics of Ermor" width="128">
+
 Resource pack pro Minecraft Java Edition **26.4.1** s vlastními modely zbraní, nástrojů, zbroje, koní a křídel.
+
+Autorem setů a jejich detailních 3D modelů je **Crashis**. Projekt vznikl jako rozšíření balíku **Blades of Majestica** od **Eftanna** o nové tematické sety. Veřejný ZIP obsahuje vlastní sety Crashise a funguje samostatně. [Blades of Majestica na CurseForge](https://www.curseforge.com/minecraft/texture-packs/blades-of-majestica)
 
 1. Stáhni `Relics-of-Ermor-26.4.1.zip` z [Releases](https://github.com/Crashis/relics-of-ermor/releases/latest).
 2. Vlož ZIP do složky `resourcepacks` svého profilu a zapni ho ve hře.
