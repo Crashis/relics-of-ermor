@@ -37,6 +37,6 @@ Plné efekty na klávese **V** a vlastní modely nošené zbroje, elytry a koní
 
 ## Blades of Majestica
 
-Původní balík od **Eftanna** má vlastní přehled: [119 zbraní s názvy a náhledy](sets/blades-of-majestica.md). Zbraně z něj nejsou součástí tohoto ZIPu.
+Původní balík od **Eftanna** má vlastní přehled: [119 zbraní s názvy a náhledy](sets/blades-of-majestica.md). Zbraně z něj nejsou součástí tohoto ZIPu. Když máš jeho balík zapnutý pod Relics of Ermor, fungují názvy z obou.
 
 Náhledy vycházejí z návrhů předmětů. Ve hře se vzhled mění podle animace a pohledu.

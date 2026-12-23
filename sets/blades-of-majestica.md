@@ -7,7 +7,7 @@ Autorem balíku a všech 119 zbraní na této stránce je **Eftann**. Balík si 
 V kovadlině přejmenuj předmět přesně podle seznamu, včetně velkých písmen. Některé názvy mají v balíku nezvyklý zápis, například `Pheonix Grace`, a fungují jen takhle. Každý název funguje na všech mečích, sekerách, krumpáčích, motykách, kopích i na palcátu.
 
 > [!IMPORTANT]
-> Relics of Ermor a Blades of Majestica upravují stejné předměty. Když zapneš oba balíky, uvidíš jen zbraně z toho, který je v seznamu výš.
+> Zapni oba balíky a **Relics of Ermor dej v seznamu nad Blades of Majestica**. Od verze Relics v0.2.1 pak fungují názvy z obou. V opačném pořadí uvidíš jen zbraně z Majestiky.
 
 ## Meče a čepele (80)
 
