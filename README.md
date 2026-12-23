@@ -28,6 +28,11 @@ Plné efekty na klávese **V** a vlastní modely nošené zbroje, elytry a koní
 - [Fallen](sets/fallen.md)
 - [Crimson](sets/crimson.md)
 - [Warlord](sets/warlord.md)
+- [Pharaoh](sets/pharaoh.md)
+- [Dwarf](sets/dwarf.md)
+- [Phoenix](sets/phoenix.md)
+- [Titan](sets/titan.md)
+- [Druid](sets/druid.md)
 - [Caliburn a velké luky](sets/special.md)
 
 Náhledy vycházejí z návrhů předmětů. Ve hře se vzhled mění podle animace a pohledu.

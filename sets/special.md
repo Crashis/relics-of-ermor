@@ -9,3 +9,7 @@
 | Luk | `Thunderwyrn` | ![Thunderwyrn](../previews/wyrms-bow-thunderwyrn.jpg) |
 | Luk | `Magmawyrm` | ![Magmawyrm](../previews/wyrms-bow-magmawyrm.jpg) |
 | Luk | `Sanquinedragon` | ![Sanquinedragon](../previews/wyrms-bow-sanquinedragon.jpg) |
+
+## Caliburn s ohněm
+
+![Caliburn s ohněm](../previews/wyrms-sword-caliburn-lit.jpg)
