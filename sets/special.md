@@ -2,14 +2,18 @@
 
 [← Přehled setů](../README.md)
 
-| Typ | Název v kovadlině | Náhled |
-| --- | --- | --- |
-| Meč | `Caliburn` | ![Caliburn](../previews/wyrms-sword-caliburn.jpg) |
-| Luk | `Dracolich` | ![Dracolich](../previews/wyrms-bow-dracolich.jpg) |
-| Luk | `Thunderwyrn` | ![Thunderwyrn](../previews/wyrms-bow-thunderwyrn.jpg) |
-| Luk | `Magmawyrm` | ![Magmawyrm](../previews/wyrms-bow-magmawyrm.jpg) |
-| Luk | `Sanquinedragon` | ![Sanquinedragon](../previews/wyrms-bow-sanquinedragon.jpg) |
+| Typ | Název v kovadlině | Náhled | Ve hře |
+| --- | --- | --- | --- |
+| Meč | `Caliburn` | ![Caliburn](../previews/wyrms-sword-caliburn.jpg) | <img src="../previews/ingame/wyrms-sword-caliburn.webp" width="224" alt="Caliburn ve hře"> |
+| Luk | `Dracolich` | ![Dracolich](../previews/wyrms-bow-dracolich.jpg) | <img src="../previews/ingame/wyrms-bow-dracolich.webp" width="224" alt="Dracolich ve hře"> |
+| Luk | `Thunderwyrn` | ![Thunderwyrn](../previews/wyrms-bow-thunderwyrn.jpg) | <img src="../previews/ingame/wyrms-bow-thunderwyrn.webp" width="224" alt="Thunderwyrn ve hře"> |
+| Luk | `Magmawyrm` | ![Magmawyrm](../previews/wyrms-bow-magmawyrm.jpg) | <img src="../previews/ingame/wyrms-bow-magmawyrm.webp" width="224" alt="Magmawyrm ve hře"> |
+| Luk | `Sanquinedragon` | ![Sanquinedragon](../previews/wyrms-bow-sanquinedragon.jpg) | <img src="../previews/ingame/wyrms-bow-sanquinedragon.webp" width="224" alt="Sanquinedragon ve hře"> |
 
 ## Caliburn s ohněm
 
-![Caliburn s ohněm](../previews/wyrms-sword-caliburn-lit.jpg)
+| Náhled | Ve hře |
+| --- | --- |
+| ![Caliburn s ohněm](../previews/wyrms-sword-caliburn-lit.jpg) | <img src="../previews/ingame/wyrms-sword-caliburn-lit.webp" width="224" alt="Caliburn s ohněm ve hře"> |
+
+S modem Animations se oheň zapaluje klávesou **V**. Bez modu hoří Caliburn pořád.
