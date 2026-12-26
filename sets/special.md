@@ -9,6 +9,7 @@
 | Luk | `Thunderwyrn` | ![Thunderwyrn](../previews/wyrms-bow-thunderwyrn.jpg) | <img src="../previews/ingame/wyrms-bow-thunderwyrn.webp" width="224" alt="Thunderwyrn ve hře"> |
 | Luk | `Magmawyrm` | ![Magmawyrm](../previews/wyrms-bow-magmawyrm.jpg) | <img src="../previews/ingame/wyrms-bow-magmawyrm.webp" width="224" alt="Magmawyrm ve hře"> |
 | Luk | `Sanquinedragon` | ![Sanquinedragon](../previews/wyrms-bow-sanquinedragon.jpg) | <img src="../previews/ingame/wyrms-bow-sanquinedragon.webp" width="224" alt="Sanquinedragon ve hře"> |
+| Luk | `Soulwyrm` | ![Soulwyrm](../previews/wyrms-bow-soulwyrm.jpg) | <img src="../previews/ingame/wyrms-bow-soulwyrm.webp" width="224" alt="Soulwyrm ve hře"> |
 
 ## Caliburn s ohněm
 
