@@ -6,11 +6,24 @@ Resource pack pro Minecraft Java Edition **26.4.1** s vlastními modely zbraní,
 
 Autorem setů a jejich detailních 3D modelů je **Crashis**. Projekt vznikl jako rozšíření balíku **Blades of Majestica** od **Eftanna** o nové tematické sety. Veřejný ZIP obsahuje vlastní sety Crashise a funguje samostatně. [Blades of Majestica na CurseForge](https://www.curseforge.com/minecraft/texture-packs/blades-of-majestica)
 
-1. Stáhni `Relics-of-Ermor-26.4.1.zip` z [Releases](https://github.com/Crashis/relics-of-ermor/releases/latest).
-2. Vlož ZIP do složky `resourcepacks` svého profilu a zapni ho ve hře.
-3. V kovadlině přejmenuj odpovídající předmět přesně podle katalogu. Pro koně použij jmenovku nebo pojmenuj koňské brnění.
+## Ke stažení
 
-Plné efekty na klávese **V** a vlastní modely nošené zbroje, elytry a koní používají klientské mody Relics of Ermor Animations a Better Armor. Efekty setů Void a Soulfire přidává Animations **1.27.1**. Oba jsou volně ke stažení: [Animations](https://github.com/Crashis/relics-of-ermor-animations/releases/latest) a [Better Armor](https://github.com/Crashis/relics-of-ermor-better-armor/releases/latest).
+| | Co přidá | Stáhnout |
+|---|---|---|
+| **Relics of Ermor** | samotný resource pack: zbraně, nástroje, zbroj, křídla a koně | [**Stáhnout pack**](https://github.com/Crashis/relics-of-ermor/releases/latest) |
+| **Animations** (mod) | efekty zbraní na klávese **V** | [**Stáhnout mod**](https://github.com/Crashis/relics-of-ermor-animations/releases/latest) |
+| **Better Armor** (mod) | vlastní 3D modely nošené zbroje, křídel a brnění na koně | [**Stáhnout mod**](https://github.com/Crashis/relics-of-ermor-better-armor/releases/latest) |
+
+Pack funguje i sám, ale bez modů neuvidíš efekty na V ani vlastní modely nošené zbroje.
+
+## Instalace
+
+1. Stáhni `Relics-of-Ermor-26.4.1.zip`, vlož ho do složky `resourcepacks` svého profilu a zapni ho ve hře.
+2. V kovadlině přejmenuj odpovídající předmět přesně podle katalogu. Pro koně použij jmenovku nebo pojmenuj koňské brnění.
+3. Mody (soubory `.jar`) vlož do složky `mods`. Potřebují **Fabric Loader 0.20.1** nebo novější a **Javu 25**, Animations navíc [Fabric API](https://modrinth.com/mod/fabric-api).
+4. Efekt zapneš i vypneš klávesou **V** se zbraní v ruce. Efekty setů Void a Soulfire má Animations od verze **1.27.1**.
+
+Mody si instaluje každý hráč u sebe, na server nepatří.
 
 ## Sety
 
