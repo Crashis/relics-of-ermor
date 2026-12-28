@@ -10,7 +10,7 @@ Autorem setů a jejich detailních 3D modelů je **Crashis**. Projekt vznikl jak
 2. Vlož ZIP do složky `resourcepacks` svého profilu a zapni ho ve hře.
 3. V kovadlině přejmenuj odpovídající předmět přesně podle katalogu. Pro koně použij jmenovku nebo pojmenuj koňské brnění.
 
-Plné efekty na klávese **V** a vlastní modely nošené zbroje, elytry a koní používají klientské mody Relics of Ermor Animations a Better Armor. Mody jsou dostupné majiteli repozitářů a lidem s uděleným přístupem.
+Plné efekty na klávese **V** a vlastní modely nošené zbroje, elytry a koní používají klientské mody Relics of Ermor Animations a Better Armor. Efekty setů Void a Soulfire přidává Animations **1.27.0**. Mody jsou dostupné majiteli repozitářů a lidem s uděleným přístupem.
 
 ## Sety
 
