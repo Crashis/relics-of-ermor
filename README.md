@@ -14,14 +14,14 @@ Autorem setů a jejich detailních 3D modelů je **Crashis**. Projekt vznikl jak
 | **Animations** (mod) | efekty zbraní na klávese **V** a brnění na klávese **C** ([náhledy](https://github.com/Crashis/relics-of-ermor-animations#efekty-brnění)) | [**Stáhnout mod**](https://github.com/Crashis/relics-of-ermor-animations/releases/latest) |
 | **Better Armor** (mod) | vlastní 3D modely nošené zbroje, křídel a brnění na koně | [**Stáhnout mod**](https://github.com/Crashis/relics-of-ermor-better-armor/releases/latest) |
 
-Pack funguje i sám, ale bez modů neuvidíš efekty na V ani vlastní modely nošené zbroje.
+Pack funguje i sám: zbraně, nástroje, štíty a ikony uvidíš bez modů. Nošenou zbroj, křídla a brnění na koně kreslí mod **Better Armor**, který si jejich modely od verze 1.27.0 nese v sobě. Efekty na V a C přidává mod **Animations**.
 
 ## Instalace
 
 1. Stáhni `Relics-of-Ermor-26.4.1.zip`, vlož ho do složky `resourcepacks` svého profilu a zapni ho ve hře.
 2. V kovadlině přejmenuj odpovídající předmět přesně podle katalogu. Pro koně použij jmenovku nebo pojmenuj koňské brnění.
 3. Mody (soubory `.jar`) vlož do složky `mods`. Potřebují **Fabric Loader 0.20.1** nebo novější a **Javu 25**, Animations navíc [Fabric API](https://modrinth.com/mod/fabric-api).
-4. Efekt zbraně zapneš i vypneš klávesou **V** se zbraní v ruce, efekt brnění klávesou **C** v brnění na sobě. K packu v0.5.3 používej Animations **1.28.0** nebo novější, efekty brnění jsou od verze **1.29.0**.
+4. Efekt zbraně zapneš i vypneš klávesou **V** se zbraní v ruce, efekt brnění klávesou **C** v brnění na sobě. K packu **v0.6.0** používej Better Armor **1.27.0** a Animations **1.30.0** nebo novější. Se starším Better Armor uvidíš na postavě jen obyčejné brnění.
 
 Mody si instaluje každý hráč u sebe, na server nepatří.
 
@@ -47,10 +47,15 @@ Mody si instaluje každý hráč u sebe, na server nepatří.
 - [Titan](sets/titan.md)
 - [Druid](sets/druid.md)
 - [Soulfire](sets/soulfire.md)
-- [Caliburn a velké luky](sets/special.md)
+- [Bastion](sets/bastion.md)
+- [Ink](sets/ink.md)
+- [Jester](sets/jester.md)
+- [Chitin](sets/chitin.md)
+- [Paladin](sets/paladin.md)
+- [Velké meče a velké luky](sets/special.md)
 
 ## Blades of Majestica
 
 Původní balík od **Eftanna** má vlastní přehled: [119 zbraní s názvy a náhledy](sets/blades-of-majestica.md). Zbraně z něj nejsou součástí tohoto ZIPu. Když máš jeho balík zapnutý pod Relics of Ermor, fungují názvy z obou.
 
-Sloupec **Náhled** ukazuje návrh předmětu. Sloupec **Ve hře** ukazuje skutečný 3D model z tohoto ZIPu ze všech stran. Kůň zůstává původní z Minecraftu a dostane jen brnění. Brnění na koni je vidět s modem Better Armor **1.26.1** nebo novějším.
+Sloupec **Náhled** ukazuje návrh předmětu. Sloupec **Ve hře** ukazuje skutečný 3D model z tohoto ZIPu ze všech stran. Kůň zůstává původní z Minecraftu a dostane jen brnění. Nošená zbroj a brnění na koni jsou vidět s modem Better Armor **1.27.0** nebo novějším.
