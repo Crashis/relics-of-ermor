@@ -40,4 +40,4 @@ Plné efekty na klávese **V** a vlastní modely nošené zbroje, elytry a koní
 
 Původní balík od **Eftanna** má vlastní přehled: [119 zbraní s názvy a náhledy](sets/blades-of-majestica.md). Zbraně z něj nejsou součástí tohoto ZIPu. Když máš jeho balík zapnutý pod Relics of Ermor, fungují názvy z obou.
 
-Sloupec **Náhled** ukazuje návrh předmětu. Sloupec **Ve hře** ukazuje skutečný 3D model z tohoto ZIPu ze všech stran. Kůň zůstává původní z Minecraftu a dostane jen brnění. Brnění na koni je vidět s modem Better Armor **1.26.0** nebo novějším.
+Sloupec **Náhled** ukazuje návrh předmětu. Sloupec **Ve hře** ukazuje skutečný 3D model z tohoto ZIPu ze všech stran. Kůň zůstává původní z Minecraftu a dostane jen brnění. Brnění na koni je vidět s modem Better Armor **1.26.1** nebo novějším.
